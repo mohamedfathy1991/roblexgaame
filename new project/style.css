@@ -1,0 +1,26 @@
+ 
+ 
+
+ .parent{
+    width: 250px;
+    height: 250px;
+    margin-bottom: 10px;
+    background-color: tomato;
+     display: flex;
+     flex-direction:  column;
+     justify-content: center;
+     align-items: center;
+
+  
+     
+    
+ }
+ .child{
+    width: 25px;
+    height: 25px;
+    background-color: green;
+    margin-bottom: 5px;
+ }
+ 
+ 
+  

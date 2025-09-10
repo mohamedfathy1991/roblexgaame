@@ -1,0 +1,162 @@
+
+.main {
+  height:100vh;
+
+   background-image:url('./hero-bg.jpg');
+   background-position: center;
+   background-size: cover;
+}
+
+
+ul li {
+  position: relative;
+}
+ul li::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 2px;
+  width: 0;
+  
+  background-color: #fff;
+  bottom:0;
+  transition: .5s;
+}
+ul li:hover::before {
+  width: 100%;
+}
+
+ h1{
+  font-style: none;
+  text-decoration-line: none;
+ }
+
+
+ .cont{
+  height:400px;
+  
+  margin-top: 40px;
+ }
+ .me{
+  width: 180px;
+  height: 5px;
+  background-color: rgb(31, 31, 223);
+ }
+
+ .courses{
+  height:10px;
+    background-color: rgb(31, 31, 223,.3);
+
+
+ }
+ .course-degree1{
+  width: 80%;
+  height: 10px;
+ }
+ .course-degree2{
+  width: 50%;
+  height: 10px;
+
+ }
+ .course-degree3{
+  width: 70%;
+  height: 10px;
+
+ }
+ .cont{
+  box-shadow: 3px 3px 2px 2px #a9a9bd;
+ }
+
+ .serv{
+  width:100px;
+   background-color: blue;
+   height: 5px;
+   margin:auto
+ }
+
+ .circle{
+  height: 100px;
+  width: 100px;
+  
+   margin: auto;
+   border: solid 8px blue;
+   border-radius: 50%;
+   margin-top:25px;
+   
+
+   
+
+ }
+ .circle:hover{
+  background-color: blue;
+  border-color: rgb(163, 163, 223);
+  transition: .4s;
+
+ }
+
+ .wifi{
+  width: 50px;
+ }
+
+ .counter-bg{
+  background-image: url('./counters-bg.jpg');
+
+  background-attachment: fixed;
+  background-size: contain;
+   color: white;
+   
+
+ }
+ .layerbg{
+  background-color: rgba(6, 6, 239, 0.3)
+ }
+
+/* 
+
+
+
+
+
+
+
+
+
+
+
+
+
+.my-defolio{
+    color: white  !important;
+    
+}
+
+
+
+
+ ul li a::before {
+  position: absolute;
+  content: "";
+  background-color: #fff;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  behavior: smooth;
+  transition: 0.5s;
+}
+nav ul li a:hover::before {
+  width: 100%;
+}
+.my-defolio {
+background-image:   url('./hero-bg.jpg');
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+.typewrite{
+    color: #fff;
+    text-decoration: none;
+
+}
+
+  */
